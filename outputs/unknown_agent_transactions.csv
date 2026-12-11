@@ -1,0 +1,8 @@
+txn_id,agent_id,county,onboarded,txn_type,amount,txn_date,week_start,amount_status,amount_missing,is_iqr_outlier,is_suspect_250k,is_unknown_agent,use_in_summary
+TX00056,AG099,Unknown,,Deposit,8507.0,2026-04-01,2026-03-29,ok,False,True,False,True,False
+TX00069,AG099,Unknown,,Withdrawal,1877.0,2026-04-24,2026-04-19,ok,False,False,False,True,False
+TX00078,AG099,Unknown,,Deposit,1770.0,2026-04-06,2026-04-05,ok,False,False,False,True,False
+TX00238,AG099,Unknown,,Deposit,4944.0,2026-04-06,2026-04-05,ok,False,False,False,True,False
+TX00268,AG099,Unknown,,Deposit,3110.0,2026-04-09,2026-04-05,ok,False,False,False,True,False
+TX00445,AG099,Unknown,,Deposit,5309.0,2026-04-27,2026-04-26,ok,False,False,False,True,False
+TX00558,AG099,Unknown,,Deposit,1639.0,2026-03-22,2026-03-22,ok,False,False,False,True,False

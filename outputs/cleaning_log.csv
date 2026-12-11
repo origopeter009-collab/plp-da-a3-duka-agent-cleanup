@@ -1,0 +1,10 @@
+step,dimension,issue,rows_affected,rows_before,rows_after,decision
+1,Uniqueness,Repeated txn_id (duplicate transactions),12,612,600,Removed; txn_id is the business key so a repeated id is the same transaction
+2,Consistency,txn_type casing / trailing whitespace,376,600,600,"Stripped, lower-cased and mapped to Deposit/Withdrawal; 0 unmapped values left as NA"
+3,Validity,txn_date in YYYY/MM/DD instead of YYYY-MM-DD,5,600,600,Normalised separator and parsed to datetime64; 0 unparseable
+4,Completeness,Blank amount (missing),15,600,600,"Kept row, amount left NaN, flagged amount_status='missing'; NOT imputed"
+4,Validity,Non-numeric amount text such as 'N/A',5,600,600,"Kept row, amount left NaN, flagged amount_status='invalid'; NOT imputed"
+5,Accuracy,"IQR outliers (fences -1,928 to 6,084)",40,600,600,Flagged only; retained in clean data
+5,Accuracy,"Repeated round value KES 250,000",5,600,600,Flagged is_suspect_250k; excluded from headline summaries pending source verification
+6,Consistency,agent_id not in agent register (referential integrity),7,600,600,"Left join keeps them; county='Unknown', flagged is_unknown_agent; excluded from county summaries and reported separately"
+7,Derived,week_start and use_in_summary flag,568,600,600,"use_in_summary = valid amount, not suspect KES 250,000, known agent"

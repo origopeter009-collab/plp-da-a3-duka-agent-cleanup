@@ -1,0 +1,6 @@
+txn_id,agent_id,county,onboarded,txn_type,amount,txn_date,week_start,amount_status,amount_missing,is_iqr_outlier,is_suspect_250k,is_unknown_agent,use_in_summary
+TX00307,AG012,Kisumu,2024-12-01,Deposit,250000.0,2026-03-02,2026-03-01,ok,False,True,True,False,False
+TX00316,AG014,Nairobi,2025-02-01,Deposit,250000.0,2026-04-01,2026-03-29,ok,False,True,True,False,False
+TX00425,AG005,Mombasa,2024-05-01,Withdrawal,250000.0,2026-03-02,2026-03-01,ok,False,True,True,False,False
+TX00464,AG009,Nakuru,2024-09-01,Withdrawal,250000.0,2026-04-11,2026-04-05,ok,False,True,True,False,False
+TX00595,AG016,Kiambu,2025-04-01,Deposit,250000.0,2026-03-11,2026-03-08,ok,False,True,True,False,False

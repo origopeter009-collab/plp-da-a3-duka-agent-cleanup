@@ -1,0 +1,14 @@
+issue,dimension,column,rows_affected
+Duplicate txn_id (repeated transactions),Uniqueness,txn_id,12
+Exact duplicate rows (all 5 columns identical),Uniqueness,all,11
+"txn_type not exactly Deposit/Withdrawal (case, trailing space)",Consistency,txn_type,384
+"  of which trailing whitespace (""DEPOSIT "")",Consistency,txn_type,111
+agent_id not in agent register (AG099),Consistency,agent_id,8
+Blank amount,Completeness,amount,15
+Text placeholder 'N/A' in amount,Validity,amount,7
+txn_date written YYYY/MM/DD instead of YYYY-MM-DD,Validity,txn_date,5
+"Repeated round amount KES 250,000 (implausible vs median)",Accuracy,amount,5
+"IQR outliers (outside -1,888 to 6,044), incl. the 250,000s",Accuracy,amount,40
+txn_date outside Mar-Apr 2026 window or before agent onboarded,Timeliness,txn_date,0
+Missing values in txn_id / agent_id / txn_type / txn_date,Completeness,other 4 cols,0
+Duplicate agent_id or blank cells in agents.csv,Uniqueness,agents.csv,0

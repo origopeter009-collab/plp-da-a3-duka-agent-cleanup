@@ -1,0 +1,11 @@
+county,txn_type,total_value,n_transactions,avg_value
+Kiambu,Deposit,84737.0,42,2018.0
+Kiambu,Withdrawal,75274.0,26,2895.0
+Kisumu,Deposit,181091.0,70,2587.0
+Kisumu,Withdrawal,74598.0,36,2072.0
+Mombasa,Deposit,141880.0,68,2086.0
+Mombasa,Withdrawal,118592.0,60,1977.0
+Nairobi,Deposit,286484.0,113,2535.0
+Nairobi,Withdrawal,154930.0,58,2671.0
+Nakuru,Deposit,181337.0,58,3126.0
+Nakuru,Withdrawal,76818.0,37,2076.0
